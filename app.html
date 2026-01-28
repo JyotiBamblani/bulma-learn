@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bulma CSS Project - Installed Version</title>
+    
+    <!-- Bulma CSS - Installed Locally -->
+    <link rel="stylesheet" href="css/bulma.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/custom.css">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar is-primary" role="navigation" aria-label="main navigation">
+        <div class="navbar-brand">
+            <a class="navbar-item" href="#">
+                <strong>Bulma Project</strong>
+            </a>
+            <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navbarMenu">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </a>
+        </div>
+        <div id="navbarMenu" class="navbar-menu">
+            <div class="navbar-start">
+                <a class="navbar-item" href="#home">Home</a>
+                <a class="navbar-item" href="#features">Features</a>
+                <a class="navbar-item" href="#skeletons">Skeletons</a>
+                <a class="navbar-item" href="#about">About</a>
+            </div>
+            <div class="navbar-end">
+                <div class="navbar-item">
+                    <button class="button is-light" id="themeToggle">
+                        <span class="icon">
+                            <i class="fas fa-moon" id="themeIcon"></i>
+                        </span>
+                        <span id="themeText">Dark Mode</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero is-medium is-primary">
+        <div class="hero-body">
+            <div class="container has-text-centered">
+                <h1 class="title is-1">
+                    Welcome to Bulma CSS
+                </h1>
+                <h2 class="subtitle is-4">
+                    A modern CSS framework based on Flexbox
+                </h2>
+                <div class="buttons is-centered mt-5">
+                    <a class="button is-large is-light">Get Started</a>
+                    <a class="button is-large is-outlined is-light">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section" id="features">
+        <div class="container">
+            <h2 class="title is-2 has-text-centered mb-6">Features</h2>
+            
+            <div class="columns is-multiline">
+                <!-- Feature Card 1 -->
+                <div class="column is-one-third">
+                    <div class="card">
+                        <div class="card-content">
+                            <p class="title is-4">
+                                <span class="icon has-text-primary">
+                                    <i class="fas fa-mobile-alt"></i>
+                                </span>
+                                Responsive
+                            </p>
+                            <p>
+                                Bulma is mobile-first and fully responsive. Your website will look great on all devices.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature Card 2 -->
+                <div class="column is-one-third">
+                    <div class="card">
+                        <div class="card-content">
+                            <p class="title is-4">
+                                <span class="icon has-text-info">
+                                    <i class="fas fa-code"></i>
+                                </span>
+                                Modern CSS
+                            </p>
+                            <p>
+                                Built with modern CSS features like Flexbox, making it easy to create beautiful layouts.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature Card 3 -->
+                <div class="column is-one-third">
+                    <div class="card">
+                        <div class="card-content">
+                            <p class="title is-4">
+                                <span class="icon has-text-success">
+                                    <i class="fas fa-palette"></i>
+                                </span>
+                                Customizable
+                            </p>
+                            <p>
+                                Easy to customize with CSS variables and SASS. Make it your own!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Components Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="title is-2 has-text-centered mb-6">Bulma Components</h2>
+            
+            <div class="columns">
+                <!-- Buttons -->
+                <div class="column">
+                    <div class="box">
+                        <h3 class="title is-5">Buttons</h3>
+                        <div class="buttons">
+                            <button class="button is-primary">Primary</button>
+                            <button class="button is-link">Link</button>
+                            <button class="button is-info">Info</button>
+                            <button class="button is-success">Success</button>
+                            <button class="button is-warning">Warning</button>
+                            <button class="button is-danger">Danger</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Forms -->
+                <div class="column">
+                    <div class="box">
+                        <h3 class="title is-5">Form Elements</h3>
+                        <div class="field">
+                            <label class="label">Name</label>
+                            <div class="control">
+                                <input class="input" type="text" placeholder="Enter your name">
+                            </div>
+                        </div>
+                        <div class="field">
+                            <div class="control">
+                                <label class="checkbox">
+                                    <input type="checkbox">
+                                    I agree to the terms and conditions
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Notification -->
+            <div class="notification is-info">
+                <button class="delete"></button>
+                <strong>Info:</strong> This is a notification box. You can use it to display important messages to users.
+            </div>
+
+            <!-- Message -->
+            <div class="message is-success">
+                <div class="message-header">
+                    <p>Success Message</p>
+                    <button class="delete" aria-label="delete"></button>
+                </div>
+                <div class="message-body">
+                    This is a success message. Bulma provides many useful components like this!
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skeleton Loading Examples Section -->
+    <section class="section skeleton-section" id="skeletons">
+        <!-- Pure CSS Toggle - Must be first for sibling selector to work -->
+        <input type="checkbox" id="skeletonToggle" class="skeleton-checkbox" checked>
+        
+        <div class="container">
+            <h2 class="title is-2 has-text-centered mb-6">Skeleton Loading Examples</h2>
+            
+            <div class="box mb-6">
+                <h3 class="title is-4 mb-4">What are Skeletons?</h3>
+                <p class="mb-4">
+                    Skeleton loaders are placeholder content that appears while data is being loaded. 
+                    They provide a better user experience by showing the structure of content before it loads.
+                </p>
+                <p class="mb-4 has-text-info">
+                    <strong>Note:</strong> This implementation uses <strong>pure CSS only</strong> - no JavaScript required! 
+                    Use the toggle below to switch between skeleton and content views.
+                </p>
+                <!-- CSS-only Toggle Switch -->
+                <div class="field">
+                    <div class="control">
+                        <label for="skeletonToggle" class="checkbox skeleton-toggle-label" style="cursor: pointer; font-size: 1.1rem;">
+                            <strong>Show Skeletons</strong> (Check to show skeletons, uncheck to show content)
+                        </label>
+                    </div>
+                    <p class="help mt-2">This toggle uses <strong>pure CSS only</strong> - no JavaScript required!</p>
+                </div>
+            </div>
+
+            <!-- Example 1: Skeleton Card -->
+            <div class="columns is-multiline">
+                <div class="column is-half">
+                    <div class="card">
+                        <div class="card-header">
+                            <p class="card-header-title">Example 1: Skeleton Card</p>
+                        </div>
+                        <div class="card-content">
+                            <!-- Skeleton Content -->
+                            <div class="skeleton-content">
+                                <div class="skeleton-card">
+                                    <div class="skeleton skeleton-avatar large mb-4"></div>
+                                    <div class="skeleton skeleton-title mb-3"></div>
+                                    <div class="skeleton skeleton-text long mb-2"></div>
+                                    <div class="skeleton skeleton-text medium mb-2"></div>
+                                    <div class="skeleton skeleton-text short"></div>
+                                </div>
+                            </div>
+                            <!-- Actual Content (hidden initially) -->
+                            <div class="actual-content">
+                                <div class="media">
+                                    <div class="media-left">
+                                        <figure class="image is-64x64">
+                                            <img src="https://via.placeholder.com/64" alt="Avatar" class="is-rounded">
+                                        </figure>
+                                    </div>
+                                    <div class="media-content">
+                                        <p class="title is-4">John Doe</p>
+                                        <p class="subtitle is-6">Software Developer</p>
+                                    </div>
+                                </div>
+                                <div class="content mt-4">
+                                    <p>This is the actual content that appears after loading. Skeleton loaders help users understand what content is coming.</p>
+                                    <p>They provide visual feedback and improve perceived performance.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example 2: Skeleton List -->
+                <div class="column is-half">
+                    <div class="card">
+                        <div class="card-header">
+                            <p class="card-header-title">Example 2: Skeleton List</p>
+                        </div>
+                        <div class="card-content">
+                            <!-- Skeleton Content -->
+                            <div class="skeleton-content">
+                                <div class="skeleton-list-item">
+                                    <div class="skeleton skeleton-avatar"></div>
+                                    <div class="skeleton-content" style="flex: 1;">
+                                        <div class="skeleton skeleton-text long mb-2"></div>
+                                        <div class="skeleton skeleton-text short"></div>
+                                    </div>
+                                </div>
+                                <div class="skeleton-list-item">
+                                    <div class="skeleton skeleton-avatar"></div>
+                                    <div class="skeleton-content" style="flex: 1;">
+                                        <div class="skeleton skeleton-text long mb-2"></div>
+                                        <div class="skeleton skeleton-text short"></div>
+                                    </div>
+                                </div>
+                                <div class="skeleton-list-item">
+                                    <div class="skeleton skeleton-avatar"></div>
+                                    <div class="skeleton-content" style="flex: 1;">
+                                        <div class="skeleton skeleton-text long mb-2"></div>
+                                        <div class="skeleton skeleton-text short"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Actual Content (hidden initially) -->
+                            <div class="actual-content">
+                                <div class="media mb-4">
+                                    <div class="media-left">
+                                        <figure class="image is-48x48">
+                                            <img src="https://via.placeholder.com/48" alt="Avatar" class="is-rounded">
+                                        </figure>
+                                    </div>
+                                    <div class="media-content">
+                                        <p class="title is-5">Alice Johnson</p>
+                                        <p class="subtitle is-6">Product Manager</p>
+                                    </div>
+                                </div>
+                                <div class="media mb-4">
+                                    <div class="media-left">
+                                        <figure class="image is-48x48">
+                                            <img src="https://via.placeholder.com/48" alt="Avatar" class="is-rounded">
+                                        </figure>
+                                    </div>
+                                    <div class="media-content">
+                                        <p class="title is-5">Bob Smith</p>
+                                        <p class="subtitle is-6">Designer</p>
+                                    </div>
+                                </div>
+                                <div class="media">
+                                    <div class="media-left">
+                                        <figure class="image is-48x48">
+                                            <img src="https://via.placeholder.com/48" alt="Avatar" class="is-rounded">
+                                        </figure>
+                                    </div>
+                                    <div class="media-content">
+                                        <p class="title is-5">Carol White</p>
+                                        <p class="subtitle is-6">Developer</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Example 3: Skeleton Image with Text -->
+            <div class="columns mt-5">
+                <div class="column is-one-third">
+                    <div class="card">
+                        <div class="card-header">
+                            <p class="card-header-title">Example 3: Image Skeleton</p>
+                        </div>
+                        <div class="card-content">
+                            <!-- Skeleton Content -->
+                            <div class="skeleton-content">
+                                <div class="skeleton skeleton-image mb-4"></div>
+                                <div class="skeleton skeleton-title mb-3"></div>
+                                <div class="skeleton skeleton-text long mb-2"></div>
+                                <div class="skeleton skeleton-text medium"></div>
+                            </div>
+                            <!-- Actual Content (hidden initially) -->
+                            <div class="actual-content">
+                                <figure class="image mb-4">
+                                    <img src="https://via.placeholder.com/400x300" alt="Placeholder">
+                                </figure>
+                                <p class="title is-5">Beautiful Image</p>
+                                <p>This is the actual image content that appears after the skeleton loading animation completes.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example 4: Skeleton Buttons -->
+                <div class="column is-one-third">
+                    <div class="card">
+                        <div class="card-header">
+                            <p class="card-header-title">Example 4: Button Skeleton</p>
+                        </div>
+                        <div class="card-content">
+                            <!-- Skeleton Content -->
+                            <div class="skeleton-content">
+                                <div class="skeleton skeleton-title mb-4"></div>
+                                <div class="skeleton skeleton-button mb-3"></div>
+                                <div class="skeleton skeleton-button mb-3"></div>
+                                <div class="skeleton skeleton-text long mb-2"></div>
+                                <div class="skeleton skeleton-text short"></div>
+                            </div>
+                            <!-- Actual Content (hidden initially) -->
+                            <div class="actual-content">
+                                <p class="title is-5 mb-4">Action Buttons</p>
+                                <div class="buttons">
+                                    <button class="button is-primary">Primary Action</button>
+                                    <button class="button is-info">Secondary Action</button>
+                                </div>
+                                <p class="mt-4">These buttons are ready to use after loading completes.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example 5: Mixed Skeleton -->
+                <div class="column is-one-third">
+                    <div class="card">
+                        <div class="card-header">
+                            <p class="card-header-title">Example 5: Mixed Content</p>
+                        </div>
+                        <div class="card-content">
+                            <!-- Skeleton Content -->
+                            <div class="skeleton-content">
+                                <div class="skeleton skeleton-avatar mb-3"></div>
+                                <div class="skeleton skeleton-text long mb-2"></div>
+                                <div class="skeleton skeleton-text medium mb-4"></div>
+                                <div class="skeleton skeleton-image mb-3"></div>
+                                <div class="skeleton skeleton-text short"></div>
+                            </div>
+                            <!-- Actual Content (hidden initially) -->
+                            <div class="actual-content">
+                                <div class="media mb-4">
+                                    <div class="media-left">
+                                        <figure class="image is-48x48">
+                                            <img src="https://via.placeholder.com/48" alt="Avatar" class="is-rounded">
+                                        </figure>
+                                    </div>
+                                    <div class="media-content">
+                                        <p class="title is-6">User Profile</p>
+                                    </div>
+                                </div>
+                                <p>This example shows a combination of different skeleton types working together.</p>
+                                <figure class="image mt-4">
+                                    <img src="https://via.placeholder.com/400x200" alt="Content">
+                                </figure>
+                                <p class="mt-4">All content loads smoothly!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="content has-text-centered">
+            <p>
+                <strong>Bulma CSS Project</strong> - Using locally installed Bulma
+            </p>
+            <p>
+                This project demonstrates basic Bulma CSS features and components
+            </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/app.js"></script>
+</body>
+</html>
+

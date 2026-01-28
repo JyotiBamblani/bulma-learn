@@ -1,0 +1,328 @@
+/* Custom CSS for Bulma Project */
+
+/* Theme Variables */
+:root {
+    --bg-color: #ffffff;
+    --text-color: #363636;
+    --card-bg: #ffffff;
+    --border-color: #dbdbdb;
+    --primary-color: #00d1b2;
+}
+
+/* Dark Theme */
+[data-theme="dark"] {
+    --bg-color: #1a1a1a;
+    --text-color: #f5f5f5;
+    --card-bg: #2d2d2d;
+    --border-color: #404040;
+    --primary-color: #00d1b2;
+}
+
+/* Body Styles */
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s ease, color 0.3s ease;
+    min-height: 100vh;
+}
+
+/* Navbar Theme Support */
+.navbar {
+    transition: background-color 0.3s ease;
+}
+
+[data-theme="dark"] .navbar.is-primary {
+    background-color: #1a1a1a;
+}
+
+/* Hero Section */
+.hero {
+    transition: background-color 0.3s ease;
+}
+
+[data-theme="dark"] .hero.is-primary {
+    background-color: #1a1a1a;
+}
+
+/* Cards and Boxes */
+.card,
+.box {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    color: var(--text-color);
+    transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--card-bg);
+    border-top: 1px solid var(--border-color);
+    color: var(--text-color);
+    transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+/* Notification */
+.notification {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    color: var(--text-color);
+    transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+/* Message */
+.message {
+    background-color: var(--card-bg);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.message-body {
+    color: var(--text-color);
+}
+
+/* Smooth Transitions */
+* {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Custom Button Styles */
+.button {
+    transition: all 0.3s ease;
+}
+
+.button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Card Hover Effect */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Custom Spacing */
+.mt-5 {
+    margin-top: 3rem;
+}
+
+.mb-6 {
+    margin-bottom: 4rem;
+}
+
+/* Responsive Adjustments */
+@media screen and (max-width: 768px) {
+    .hero .title {
+        font-size: 2rem;
+    }
+    
+    .hero .subtitle {
+        font-size: 1.25rem;
+    }
+}
+
+/* ============================================
+   SKELETON LOADING STYLES
+   ============================================ */
+
+/* Skeleton Base */
+.skeleton {
+    background: linear-gradient(
+        90deg,
+        var(--skeleton-base) 25%,
+        var(--skeleton-shine) 50%,
+        var(--skeleton-base) 75%
+    );
+    background-size: 200% 100%;
+    animation: skeleton-loading 1.5s ease-in-out infinite;
+    border-radius: 4px;
+}
+
+/* Skeleton Color Variables */
+:root {
+    --skeleton-base: #e8e8e8;
+    --skeleton-shine: #f5f5f5;
+}
+
+[data-theme="dark"] {
+    --skeleton-base: #3a3a3a;
+    --skeleton-shine: #4a4a4a;
+}
+
+/* Skeleton Animation */
+@keyframes skeleton-loading {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+/* Skeleton Text */
+.skeleton-text {
+    height: 1em;
+    margin-bottom: 0.5em;
+}
+
+.skeleton-text:last-child {
+    margin-bottom: 0;
+}
+
+.skeleton-text.short {
+    width: 60%;
+}
+
+.skeleton-text.medium {
+    width: 80%;
+}
+
+.skeleton-text.long {
+    width: 100%;
+}
+
+/* Skeleton Title */
+.skeleton-title {
+    height: 1.5em;
+    width: 70%;
+    margin-bottom: 1em;
+}
+
+/* Skeleton Avatar */
+.skeleton-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.skeleton-avatar.large {
+    width: 64px;
+    height: 64px;
+}
+
+.skeleton-avatar.small {
+    width: 32px;
+    height: 32px;
+}
+
+/* Skeleton Image */
+.skeleton-image {
+    width: 100%;
+    height: 200px;
+    border-radius: 4px;
+}
+
+.skeleton-image.square {
+    aspect-ratio: 1;
+}
+
+.skeleton-image.portrait {
+    aspect-ratio: 3/4;
+}
+
+/* Skeleton Button */
+.skeleton-button {
+    height: 2.5em;
+    width: 120px;
+    border-radius: 4px;
+}
+
+/* Skeleton Card */
+.skeleton-card {
+    padding: 1.5rem;
+}
+
+.skeleton-card .skeleton-avatar {
+    margin-bottom: 1rem;
+}
+
+/* Skeleton List Item */
+.skeleton-list-item {
+    display: flex;
+    align-items: center;
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.skeleton-list-item:last-child {
+    border-bottom: none;
+}
+
+.skeleton-list-item .skeleton-avatar {
+    margin-right: 1rem;
+    flex-shrink: 0;
+}
+
+.skeleton-list-item .skeleton-content {
+    flex: 1;
+}
+
+/* ============================================
+   PURE CSS SKELETON TOGGLE (NO JAVASCRIPT)
+   ============================================ */
+
+/* Hide the checkbox visually but keep it functional */
+.skeleton-checkbox {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+    pointer-events: none;
+}
+
+/* Style the label to look like a toggle */
+.skeleton-toggle-label {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.skeleton-toggle-label:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+[data-theme="dark"] .skeleton-toggle-label:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* When checkbox is checked: Show skeletons, hide content */
+#skeletonToggle:checked ~ .container .skeleton-content {
+    display: block !important;
+    animation: fadeIn 0.3s ease-in;
+}
+
+#skeletonToggle:checked ~ .container .actual-content {
+    display: none !important;
+}
+
+/* When checkbox is unchecked: Hide skeletons, show content */
+#skeletonToggle:not(:checked) ~ .container .skeleton-content {
+    display: none !important;
+}
+
+#skeletonToggle:not(:checked) ~ .container .actual-content {
+    display: block !important;
+    animation: fadeIn 0.5s ease-in;
+}
+
+/* Default state when page loads (checkbox is checked) */
+.skeleton-content {
+    display: block;
+    animation: fadeIn 0.3s ease-in;
+}
+
+.actual-content {
+    display: none;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
